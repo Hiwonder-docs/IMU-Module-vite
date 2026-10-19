@@ -30,11 +30,11 @@ The build artifacts under `projects/` are committed to the repository. Open
 The GitHub Pages direct URL is:
 
 ```text
-https://hiwonder-docs.github.io//IMU-Module-vite/projects//IMU-Module/en/latest/
+https://hiwonder-docs.github.io/IMU-Module-vite/projects/IMU-Module/en/latest/
 ```
 
 The public-facing URL (via the baota Nginx reverse proxy) is:
 
 ```text
-https://wiki-test.hiwonder.com/projects//IMU-Module/en/latest/
+https://wiki-test.hiwonder.com/projects/IMU-Module/en/latest/
 ```
